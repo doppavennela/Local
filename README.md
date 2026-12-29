@@ -10,5 +10,3 @@ Beneficiaries: Domestic and international tourists, Telugu/Tenglish-speaking tra
 Why It Matters: Shifts tourism income from crowded commercial hotspots to small local businesses, preserves fading oral histories and regional crafts in Telugu, and saves travelers hours of manual trip planning by adapting routes on the fly.
 
 Planned Tech Stack: Sarvam Saaras STT (for Telugu, English, and Tenglish voice input), Sarvam Bulbul TTS (for natural voice replies), an LLM-based AI travel agent for dynamic itinerary planning and re-routing, a community-moderated knowledge hub/vector database for geo-pinned stories (separating verified facts from local folklore), Google Maps/routing APIs, and Cursor/Replit + Vercel for building and deploying the web app.
-
-Next Steps (Phase 2): Build a working prototype focused on key Visakhapatnam neighborhoods with voice-based story submission, Telugu-English transcription/translation, and instant voice-driven itinerary re-routing.
